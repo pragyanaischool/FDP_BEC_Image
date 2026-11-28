@@ -22,7 +22,7 @@ from image_processing import (
 
 st.set_page_config(
     page_title="PragyanAI Image Processing Studio",
-    page_icon="🖼️",
+    page_icon="",
     layout="wide"
 )
 
@@ -31,8 +31,8 @@ st.set_page_config(
 # APPLICATION HEADER
 # --------------------------------------------------
 
-st.title("🖼️ PragyanAI Image Processing Studio")
-
+st.title(" PragyanAI Image Processing Studio")
+st.image("")
 st.markdown("""
 Explore fundamental Digital Image Processing techniques
 using Python, Pillow and Streamlit.
@@ -47,7 +47,7 @@ st.divider()
 # SIDEBAR - IMAGE UPLOAD
 # --------------------------------------------------
 
-st.sidebar.header("⚙️ Image Processing Controls")
+st.sidebar.header(" Image Processing Controls")
 
 uploaded_file = st.sidebar.file_uploader(
     "Upload an Image",
@@ -224,7 +224,7 @@ if uploaded_file is not None:
 
         with col2:
 
-            st.subheader("✨ Processed Image")
+            st.subheader(" Processed Image")
 
             st.image(
                 processed_image,
@@ -237,7 +237,7 @@ if uploaded_file is not None:
         # IMAGE INFORMATION
         # ------------------------------------------
 
-        st.subheader("📊 Image Information")
+        st.subheader(" Image Information")
 
         info1, info2, info3, info4 = st.columns(4)
 
@@ -277,7 +277,7 @@ if uploaded_file is not None:
         )
 
         st.download_button(
-            label="⬇️ Download Processed Image",
+            label=" Download Processed Image",
             data=output_buffer.getvalue(),
             file_name="pragyanai_processed_image.png",
             mime="image/png",
